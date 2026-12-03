@@ -978,7 +978,7 @@
       <button class="btn-veille sec" onclick="loadVeille(true)" id="btnRefresh">🔄 Actualiser</button>
       <select id="rapportModelSel" class="model-select" title="Modèle IA : Flash = rapide & économique · Pro = analyse plus approfondie">
         <option value="gemini-2.5-flash">⚡ Flash</option>
-        <option value="gemini-2.5-pro" selected>🎯 Pro</option>
+        <option value="gemini-3.8-flash" selected>🚀 3.8 Flash</option>
       </select>
       <!-- v10 : Rapport mode court/long -->
       <div class="rapport-mode-toggle" title="Format du rapport : 5 min = synthèse décideurs · 10 min = analyse complète">
@@ -1188,7 +1188,7 @@
   <div style="display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:14px">
     <select id="articleModelSel" class="model-select" title="Flash = rapide & économique · Pro = qualité maximale, analyse approfondie">
       <option value="gemini-2.5-flash">⚡ Flash — rapide</option>
-      <option value="gemini-2.5-pro" selected>🎯 Pro — qualité max</option>
+      <option value="gemini-3.8-flash" selected>🚀 3.8 Flash — recommandé</option>
     </select>
     <label class="skip-img-lbl">
       <input type="checkbox" id="skipImages">
@@ -1929,7 +1929,7 @@ function reset(){
 async function generate(){
   hideErr();
   const apiKey=getKey();
-  const articleModel=document.getElementById('articleModelSel')?.value||'gemini-2.5-pro';
+  const articleModel=document.getElementById('articleModelSel')?.value||'gemini-3.8-flash';
   const skipImages=document.getElementById('skipImages')?.checked||false;
   if(!apiKey){
     showErr('Clé API manquante. Saisissez votre clé Google AI Studio en haut de la page.','');
