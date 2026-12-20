@@ -1,0 +1,76 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Roboto,'Noto Color Emoji',sans-serif;color:#fff;background:linear-gradient(165deg,#008080 0%,#005a5a 100%);position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35}
+#b1{width:700px;height:700px;background:#2fd1c4;left:-200px;top:200px}
+#b2{width:600px;height:600px;background:#00b3a6;right:-200px;bottom:300px}
+.scene{position:absolute;left:0;right:0;top:300px;bottom:380px;padding:0 90px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.el{opacity:0}
+.tag{display:inline-block;align-self:flex-start;padding:14px 30px;border-radius:999px;background:rgba(255,255,255,.18);font-weight:700;font-size:34px;letter-spacing:1.5px;text-transform:uppercase}
+h1{font-size:124px;line-height:1.02;font-weight:900;margin:36px 0}
+h2{font-size:92px;line-height:1.06;font-weight:900;margin:30px 0}
+p{font-size:52px;line-height:1.35;font-weight:500;opacity:.95}
+.big{font-size:230px;font-weight:900;line-height:1}
+.card{background:#fff;color:#0f3a3a;border-radius:40px;padding:48px 52px;box-shadow:0 20px 50px rgba(0,40,40,.3);margin-top:34px;font-size:54px;line-height:1.3;font-weight:700}
+.card small{display:block;font-size:38px;font-weight:500;color:#3e6565;margin-top:14px}
+.hl{background:#ffd166;color:#0f3a3a;padding:0 14px;border-radius:14px}
+#bar{position:absolute;left:90px;right:90px;top:220px;height:10px;border-radius:10px;background:rgba(255,255,255,.2)}
+#barf{height:100%;width:0;border-radius:10px;background:#fff}
+.brand{position:absolute;left:90px;bottom:250px;display:flex;align-items:center;gap:20px;font-weight:700;font-size:36px}
+.logo{width:76px;height:76px;border-radius:22px;background:#fff;color:#008080;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:30px}
+.src{font-size:34px;opacity:.8;margin-top:40px;font-weight:400}
+</style></head><body>
+<div class="blob" id="b1"></div><div class="blob" id="b2"></div>
+<div id="bar"><div id="barf"></div></div>
+
+<div class="scene" data-s="0" data-e="3.6">
+ <div class="tag el" data-in="0.1">🎄 Avant la bûche</div>
+ <h1 class="el" data-in="0.35">Ta montre te ment sur tes <span class="hl">calories</span> 🔥</h1>
+ <p class="el" data-in="1.1">(un peu… beaucoup)</p>
+</div>
+
+<div class="scene" data-s="3.6" data-e="7.4">
+ <h2 class="el" data-in="3.8">Les « calories brûlées »</h2>
+ <p class="el" data-in="4.3">ne sont pas mesurées.</p>
+ <div class="card el" data-in="5.0">C'est une <span class="hl">estimation</span><small>calculée à partir de ton pouls, de tes pas, de ton poids…</small></div>
+</div>
+
+<div class="scene" data-s="7.4" data-e="12.4">
+ <div class="tag el" data-in="7.6">🔬 Étude Stanford</div>
+ <p class="el" data-in="8.0" style="margin-top:34px">7 bracelets testés.<br>Sur les calories, l'erreur allait jusqu'à</p>
+ <div class="big el" data-in="9.0">93 %</div>
+ <p class="el" data-in="10.0">Aucun n'était vraiment précis.</p>
+</div>
+
+<div class="scene" data-s="12.4" data-e="15.8">
+ <h2 class="el" data-in="12.6">❤️ Bonne nouvelle</h2>
+ <div class="card el" data-in="13.2">Le <span class="hl">pouls</span>, lui, est plutôt fiable<small>dans la même étude (marche, course, vélo)</small></div>
+</div>
+
+<div class="scene" data-s="15.8" data-e="20.0">
+ <div class="tag el" data-in="16.0">💡 Mon conseil</div>
+ <h2 class="el" data-in="16.4">Compare tes journées entre elles</h2>
+ <p class="el" data-in="17.4">…mais ne compte pas ta part de bûche avec ta montre 🎂</p>
+</div>
+
+<div class="scene" data-s="20.0" data-e="23.5">
+ <h2 class="el" data-in="20.2">Abonne-toi pour comprendre tes données 💚</h2>
+ <p class="el" data-in="21.0">La santé connectée, expliquée simplement.</p>
+ <div class="src el" data-in="21.4">Source : Stanford Medicine, J. Pers. Med. (2017)<br>Ne remplace pas un avis médical.</div>
+</div>
+
+<div class="brand"><div class="logo">MS</div>@mysentinelsolutions</div>
+<script>
+const T=23.5;const ease=x=>1-Math.pow(1-x,3);const cl=x=>Math.max(0,Math.min(1,x));
+window.render=t=>{
+ document.querySelectorAll('.scene').forEach(s=>{const a=+s.dataset.s,e=+s.dataset.e;
+  let o=cl((t-a)/0.25)*cl((e-t)/0.25); if(e>=T) o=cl((t-a)/0.25); s.style.opacity=o;});
+ document.querySelectorAll('.el').forEach(el=>{const p=ease(cl((t-+el.dataset.in)/0.45));
+  el.style.opacity=p;el.style.transform=`translateY(${50*(1-p)}px)`;});
+ document.querySelectorAll('.big').forEach(el=>{const p=cl((t-+el.dataset.in)/0.6);el.style.transform=`scale(${0.6+0.4*ease(p)})`;});
+ document.getElementById('barf').style.width=(100*t/T)+'%';
+ b1.style.transform=`translate(${Math.sin(t/3)*80}px,${Math.cos(t/4)*60}px)`;
+ b2.style.transform=`translate(${Math.cos(t/3.5)*70}px,${Math.sin(t/2.5)*60}px)`;
+};render(0);
+</script></body></html>
