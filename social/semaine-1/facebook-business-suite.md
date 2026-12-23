@@ -75,7 +75,7 @@ Le Withings Sleep Analyzer se glisse sous le matelas. Rien à porter, rien à re
 Parfait pour ceux qui n'aiment pas dormir avec une montre ou une bague.
 ⚠️ Ce n'est pas un avis médical : en cas de fatigue persistante, parles-en à ton médecin.
 
-👉 Voir le produit : https://amzn.to/47YhNRB
+👉 Voir le produit : https://www.amazon.fr/dp/B084HS3HRD?tag=mysentinels-21
 
 Lien affilié : je peux toucher une commission, sans surcoût pour toi. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.
 ```

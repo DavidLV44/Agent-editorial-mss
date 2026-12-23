@@ -68,7 +68,7 @@ Si tu n'aimes pas dormir avec une montre, la bague connectée est faite pour toi
 
 C'est la suite logique de mon post de mercredi sur les phases du sommeil : la bague les estime toute la nuit, sans te gêner.
 
-👉 Voir la bague : https://amzn.to/4r8OEKE
+👉 Voir la bague : https://www.amazon.fr/dp/B0D9WVWC5B?tag=mysentinels-21
 
 🔗 Lien affilié : je peux toucher une commission, sans surcoût pour toi. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.
 Contenu informatif : il ne remplace pas un avis médical.

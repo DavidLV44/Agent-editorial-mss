@@ -99,7 +99,7 @@ Le Withings Sleep Analyzer se glisse sous le matelas. Rien à porter, rien à re
 Parfait pour ceux qui n'aiment pas dormir avec une montre ou une bague.
 ⚠️ Ce n'est pas un avis médical : en cas de fatigue persistante, parles-en à ton médecin.
 
-👉 Voir le produit : https://amzn.to/47YhNRB
+👉 Voir le produit : https://www.amazon.fr/dp/B084HS3HRD?tag=mysentinels-21
 
 Lien affilié : je peux toucher une commission, sans surcoût pour toi. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.
 
@@ -172,7 +172,7 @@ L'idée : suivre ses progrès dans le temps, pas juste un chiffre sur la balance
 
 ⚠️ Les mesures sont informatives et ne remplacent pas un avis médical.
 
-👉 Voir le produit : https://amzn.to/43NlerF
+👉 Voir le produit : https://www.amazon.fr/dp/B0C5JP7HN7?tag=mysentinels-21
 
 Lien affilié : je peux toucher une commission, sans surcoût pour toi. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.
 
@@ -308,7 +308,7 @@ Ta résolution sport commence aujourd'hui ? Pour démarrer sans te ruiner, je te
 ✅ Suivi des pas, du sommeil et des séances
 ✅ Parfaite pour une première montre fitness
 
-👉 Voir la montre : https://amzn.to/4aHzsPb
+👉 Voir la montre : https://www.amazon.fr/dp/B0F29Y67ZR?tag=mysentinels-21
 
 🔗 Lien affilié : je peux toucher une commission, sans surcoût pour toi. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.
 Contenu informatif : il ne remplace pas un avis médical.
