@@ -57,6 +57,10 @@ Les 3 guides sont en ligne et attendent leurs liens affiliés :
 | Tensiomètre | Withings BPM Connect | B07SJV1HNR |
 | Massage | Theragun Prime (Therabody) | B0FNX6PMRR |
 | Massage | Hyperice Hypervolt | B0CVSD725F |
+| Tensiomètre | Omron M7 Intelli IT | B0DF5QKYTG |
+| Tensiomètre | Omron M3 | B0B4VS7P24 |
+| Luminothérapie | Lampe Beurer 10 000 lux (2e modèle) | B0CJ3C6ZV1 |
+| Massage | Renpho | B085NTR26K |
 
-Encore à trouver : lampe 10 000 lux petit budget · Omron M7 Intelli IT · Omron M3 / Beurer BM 54 · Withings BPM Core · Theragun Mini · pistolet petit prix (Renpho…).
+Encore possible (facultatif) : Withings BPM Core · Theragun Mini.
 Format des liens : https://www.amazon.fr/dp/ASIN?tag=mysentinels-21
