@@ -46,3 +46,17 @@ Les 3 guides sont en ligne et attendent leurs liens affiliés :
 - Reel : « 3 erreurs avec ta lampe de luminothérapie »
 - Carrousel : « Bras ou poignet ? Le bon tensiomètre en 30 s »
 - Reel : « Les 4 embouts du pistolet de massage expliqués »
+
+## ✅ Liens intégrés (23 déc. 2026, tag mysentinels-21)
+
+| Guide | Produit | ASIN |
+|---|---|---|
+| Luminothérapie | Lampe de luminothérapie Beurer | B086WZ8BP9 |
+| Luminothérapie | Lumie Vitamin L | B073X26ZNZ |
+| Luminothérapie | Lumie Bodyclock Luxe (simulateur d'aube) | B07XFXWS51 |
+| Tensiomètre | Withings BPM Connect | B07SJV1HNR |
+| Massage | Theragun Prime (Therabody) | B0FNX6PMRR |
+| Massage | Hyperice Hypervolt | B0CVSD725F |
+
+Encore à trouver : lampe 10 000 lux petit budget · Omron M7 Intelli IT · Omron M3 / Beurer BM 54 · Withings BPM Core · Theragun Mini · pistolet petit prix (Renpho…).
+Format des liens : https://www.amazon.fr/dp/ASIN?tag=mysentinels-21
